@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechElevate | IITian Led GATE & Placement Prep</title>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
+        
+        body { font-family: 'Inter', sans-serif; background-color: #0b0f19; color: #f8fafc; scroll-behavior: smooth; }
+        
+        .glass { background: rgba(255, 255, 255, 0.03); backdrop-filter: blur(10px); border: 1px solid rgba(255, 255, 255, 0.1); }
+        .gradient-text { background: linear-gradient(90deg, #38bdf8, #818cf8); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+        .cs-card:hover { border-color: #38bdf8; box-shadow: 0 0 20px rgba(56, 189, 248, 0.2); }
+        .ee-card:hover { border-color: #fbbf24; box-shadow: 0 0 20px rgba(251, 191, 36, 0.2); }
+        
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: #0b0f19; }
+        ::-webkit-scrollbar-thumb { background: #334155; border-radius: 10px; }
+    </style>
+</head>
+<body>
+
+    <nav class="fixed w-full z-50 glass py-4 px-6 flex justify-between items-center">
+        <div class="text-2xl font-bold tracking-tighter"><span class="text-sky-400">IIT</span>Experts</div>
+        <div class="hidden md:flex space-x-8 text-sm font-medium">
+            <a href="#home" class="hover:text-sky-400 transition">Home</a>
+            <a href="#mentors" class="hover:text-sky-400 transition">Mentors</a>
+            <a href="#courses" class="hover:text-sky-400 transition">Courses</a>
+            <a href="#curriculum" class="hover:text-sky-400 transition">Curriculum</a>
+        </div>
+        <button class="bg-sky-500 hover:bg-sky-600 px-5 py-2 rounded-full text-sm font-bold transition">Enroll Now</button>
+    </nav>
+
+    <section id="home" class="relative h-screen flex items-center justify-center text-center px-4 overflow-hidden">
+        <div class="absolute w-96 h-96 bg-sky-500/20 rounded-full blur-[120px] -top-20 -left-20"></div>
+        <div class="absolute w-96 h-96 bg-indigo-500/20 rounded-full blur-[120px] -bottom-20 -right-20"></div>
+        
+        <div data-aos="fade-up">
+            <h1 class="text-5xl md:text-7xl font-extrabold mb-6 leading-tight">
+                Cracking <span class="gradient-text">GATE & FAANG</span> <br> Is A Science.
+            </h1>
+            <p class="text-gray-400 text-lg md:text-xl max-w-2xl mx-auto mb-10">
+                Direct mentorship from IITians for CS and Electrical Engineering. 
+                Bridging the gap between competitive theory and industrial practice.
+            </p>
+            <div class="flex flex-col md:flex-row gap-4 justify-center">
+                <a href="#courses" class="bg-white text-black px-8 py-4 rounded-xl font-bold hover:bg-gray-200 transition">Start Learning</a>
+                <a href="#mentors" class="glass px-8 py-4 rounded-xl font-bold hover:bg-white/10 transition">Meet the IITians</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="mentors" class="py-24 px-6 max-w-7xl mx-auto">
+        <h2 class="text-4xl font-bold text-center mb-16" data-aos="fade-up">Your <span class="text-sky-400">Mentors</span></h2>
+        
+        <div class="grid md:grid-cols-2 gap-12">
+            <div class="glass p-8 rounded-3xl flex flex-col md:flex-row items-center gap-8 cs-card transition duration-500" data-aos="fade-right">
+                <img src="a.jpg" alt="Abhay" class="w-48 h-48 rounded-2xl object-cover border-4 border-sky-500/30 shadow-2xl">
+                <div>
+                    <h3 class="text-3xl font-bold mb-2">Abhay Upadhyay</h3>
+                    <p class="text-sky-400 font-semibold mb-4 underline">IIT CSE Expert</p>
+                    <p class="text-gray-400 mb-6 text-sm leading-relaxed">Specializing in Competitive Programming and Core CS Fundamentals. Helping students land roles at Google, Amazon, and Microsoft.</p>
+                    <a href="https://www.linkedin.com/in/abhay-upadhyay-22a1a7236/" class="text-white hover:text-sky-400 text-2xl"><i class="fab fa-linkedin"></i></a>
+                </div>
+            </div>
+
+            <div class="glass p-8 rounded-3xl flex flex-col md:flex-row items-center gap-8 ee-card transition duration-500" data-aos="fade-left">
+                <img src="b.jpg" alt="Anshuman" class="w-48 h-48 rounded-2xl object-cover border-4 border-yellow-500/30 shadow-2xl">
+                <div>
+                    <h3 class="text-3xl font-bold mb-2">Anshuman Sharma</h3>
+                    <p class="text-yellow-400 font-semibold mb-4 underline">IIT EE Expert</p>
+                    <p class="text-gray-400 mb-6 text-sm leading-relaxed">Master of Core Electrical Engineering. Focused on GATE AIR ranking and technical placements in PSU and Semiconductor giants.</p>
+                    <a href="https://www.linkedin.com/in/anshuman-sharma-137018373" class="text-white hover:text-yellow-400 text-2xl"><i class="fab fa-linkedin"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="curriculum" class="py-24 bg-[#0d1321]">
+        <div class="max-w-7xl mx-auto px-6">
+            <h2 class="text-4xl font-bold text-center mb-4" data-aos="fade-up">Deep-Dive Curriculum</h2>
+            <p class="text-center text-gray-500 mb-16">Optimized for GATE Syllabus & Placement Coding Rounds</p>
+
+            <div class="grid lg:grid-cols-2 gap-16">
+                <div data-aos="fade-up">
+                    <div class="flex items-center gap-4 mb-8">
+                        <div class="p-3 bg-sky-500/20 rounded-lg text-sky-400"><i class="fas fa-code text-2xl"></i></div>
+                        <h3 class="text-2xl font-bold">Computer Science Module</h3>
+                    </div>
+                    
+                    <div class="space-y-4">
+                        <details class="glass p-4 rounded-xl group" open>
+                            <summary class="font-bold cursor-pointer list-none flex justify-between">DSA (Data Structures) <i class="fas fa-chevron-down text-sky-400 group-open:rotate-180 transition"></i></summary>
+                            <div class="mt-4 text-sm text-gray-400 leading-7">
+                                <strong>GATE:</strong> Focus on Asymptotic Analysis, Heaps, Graph Algorithms (Dijkstra, Prim's), and AVL Trees.<br>
+                                <strong>Placement:</strong> Pattern-based LeetCode solving, Dynamic Programming, and Recursion.
+                            </div>
+                        </details>
+                        <details class="glass p-4 rounded-xl group">
+                            <summary class="font-bold cursor-pointer list-none flex justify-between">Operating Systems <i class="fas fa-chevron-down text-sky-400"></i></summary>
+                            <div class="mt-4 text-sm text-gray-400 leading-7">
+                                <strong>GATE:</strong> Virtual Memory, Paging, Page Replacement, Disk Scheduling.<br>
+                                <strong>Placement:</strong> Linux Internals, Shell Scripting, Threading, and Deadlock scenarios.
+                            </div>
+                        </details>
+                        </div>
+                </div>
+
+                <div data-aos="fade-up" data-aos-delay="200">
+                    <div class="flex items-center gap-4 mb-8">
+                        <div class="p-3 bg-yellow-500/20 rounded-lg text-yellow-400"><i class="fas fa-bolt text-2xl"></i></div>
+                        <h3 class="text-2xl font-bold">Electrical Module</h3>
+                    </div>
+                    
+                    <div class="space-y-4">
+                        <details class="glass p-4 rounded-xl group" open>
+                            <summary class="font-bold cursor-pointer list-none flex justify-between">Signals & Systems <i class="fas fa-chevron-down text-yellow-400 group-open:rotate-180 transition"></i></summary>
+                            <div class="mt-4 text-sm text-gray-400 leading-7">
+                                <strong>GATE:</strong> LTI Systems, Continuous/Discrete Fourier Series, Sampling Theorem.<br>
+                                <strong>Placement:</strong> Digital Signal Processing (DSP), MATLAB implementation, and Filter Design.
+                            </div>
+                        </details>
+                        <details class="glass p-4 rounded-xl group">
+                            <summary class="font-bold cursor-pointer list-none flex justify-between">Power Electronics <i class="fas fa-chevron-down text-yellow-400"></i></summary>
+                            <div class="mt-4 text-sm text-gray-400 leading-7">
+                                <strong>GATE:</strong> DC-DC Converters (Buck-Boost), Phase Controlled Rectifiers, Inverters.<br>
+                                <strong>Placement:</strong> EV Battery Management, Smart Grid Tech, and Semiconductor device testing.
+                            </div>
+                        </details>
+                        </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-12 border-t border-white/10 text-center text-gray-500 text-sm">
+        <p>&copy; 2024 TechElevate Startup. Led by IIT Experts. All Rights Reserved.</p>
+    </footer>
+
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script>
+        AOS.init({
+            duration: 800,
+            offset: 100,
+            once: true
+        });
+    </script>
+</body>
+  </html>
+
